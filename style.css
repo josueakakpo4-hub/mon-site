@@ -1,0 +1,226 @@
+/*---page---*/
+*{
+	margin:0;
+	padding:0;
+}
+/*---navigation---*/
+header{
+	background-color:#8B4513;
+	border-bottom:3px solid #AO522D;
+	opacity:0.7;
+	height:100px;
+	width:100%;
+	display:flex;
+	align-items:center;
+}
+header h2{
+	font-family:Garamond, sans-serif;
+	font-size:25px;
+	font-style:italic;
+}
+img{
+	height:100px;
+	width:100px;
+	border-radius:100px;
+	margin-right:20px;
+	margin-left:15px;
+}
+nav{
+	margin-left:700px;
+}
+nav a{
+	border:3px solid #DEB887;
+	background-color:#A0522D;
+	border-radius:50px;
+	display:inline;
+	text-align:center;
+	margin:10px;
+	padding:10px;
+	color:#FFEBCD;
+	text-decoration:none;
+	
+}
+nav a:hover{
+	border-color:#DEB887;
+	background-color:#DEB887;
+	color:white;
+}
+/*---corps---*/
+body{
+	background-color:#DEB887;
+}
+#pano{
+	background-image:url("akuimg1.jpeg");
+	height:500px;
+	background-repeat:no-repeat;
+	background-size:cover;
+	
+}
+.p1, .p2, .p3{
+	font-size:60px;
+	color: #FDF8F2;
+	text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.85);
+	word-spacing:20px;
+}
+.p2{
+	font-size:100px;
+}
+.ancre{
+	color:#DEB887;
+	border-radius:10px;
+	font-size:50px;
+	border:5px solid #DEB887;
+}
+.ancre:hover{
+	color:white;
+	background-color:#DEB887;
+}
+#def{
+	font-size:100px;
+	font-style:italic;
+}
+.trend{
+	border:2px solid black;
+	width:800px;
+	height:900px;
+	border-radius:30px;
+	margin-left:500px;
+	background-color:#8B4513;
+	margin:30px;
+	box-shadow:0px 0px 15px black;
+	border-radius:30;
+	text-align:center;
+	font-size:30px;
+	color: #FDF8F2;
+}
+.tendances{
+	padding-left:330px;
+}
+.trend img{
+	border-radius:10px;
+	margin-top:50px;
+	height:500px;
+	margin:50px;
+	width:50%;
+}
+.description{
+	margin:30px;
+}
+.retour{
+	font-size:30px;
+	text-align:center;
+	margin-top:50px;
+}
+footer{
+	height:100px;
+	text-align:center;
+}
+/*---formulaire---*/
+.formule{
+	display:block;
+	font-size:30px;
+	background-color:#8B4513;
+	text-align:center;
+	border:5px solid black;
+	border-radius:30px;
+	box-shadow:0 0 10px black;
+	width:800px;
+	height:500px;
+	color:#FDF8F2;
+	margin-left:330px;
+	margin-top:50px;
+	padding:20px;
+}
+.connect{
+	font-size:70px;
+	font-style:italic;
+	text-align:center;
+}
+.logofc{
+	margin-left:700px;
+}
+.logofcb{
+	margin-left:720px;
+}
+input{
+	margin-bottom:30px;
+	height:30px;
+	width:150px;
+	border-radius:30px;
+	padding:5px;
+}
+button{
+	padding:20px;
+	font-size:25px;
+	color:#A0522D;
+	border-radius:30px;
+	width:400px;
+}
+/*---catalogue---*/
+.bob{
+	margin-left:700px;
+}
+.bobo{
+	margin-left:710px;
+}
+.cata{
+	height:900px;
+	width:200px;
+	margin-left:250px;
+	padding-bottom:8px;
+}
+.list{
+	width:800px;
+	background-color:#8B4513;
+	height:800px;
+	padding:20px;
+	margin:80px;
+	border:3px solid black;
+	border-radius:10px;
+}
+.list img{
+	border-radius:10px;
+	margin-top:50px;
+	height:600px;
+	margin:50px;
+	margin-left:18%;
+	width:500px;
+}
+.list .description{
+	font-size:50px;
+	font-style:italic;
+	text-align:center;
+}
+.lolo{
+	margin-top:2800px;
+}
+/* === RESPONSIVE TÉLÉPHONE === */
+@media screen and (max-width: 767px) {
+
+  /* Empêche la page de déborder sur les côtés */
+  body {
+    overflow-x: hidden;
+    font-size: 16px;
+  }
+
+  /* Adapte les images et vidéos à l'écran */
+  img, video, iframe {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Empile automatiquement les éléments côte à côte */
+  header, nav, ul, section, main, footer, div {
+    flex-direction: column;
+    max-width: 100%;
+  }
+
+  /* Réduit les grands titres */
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
